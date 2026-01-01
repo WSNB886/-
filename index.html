@@ -1,0 +1,3022 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>元旦·超时空祝福信封 | 2026专属</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+	<style>
+		/* ==================== CSS变量和基础重置 ==================== */
+		:root {
+			--primary: #6366f1;
+			--primary-light: #818cf8;
+			--primary-dark: #4f46e5;
+			--accent: #ec4899;
+			--accent-light: #f472b6;
+			--accent-dark: #db2777;
+			--success: #10b981;
+			--success-light: #34d399;
+			--warning: #f59e0b;
+			--warning-light: #fbbf24;
+			--error: #ef4444;
+			--error-light: #f87171;
+			--cai-color: #4ade80;
+			--cai-light: #86efac;
+			--cai-dark: #16a34a;
+			--darkzone-blue: #0ea5e9;
+			--darkzone-dark: #0f172a;
+			--starlight: #fde047;
+			--koi-orange: #fb923c;
+			
+			--bg-primary: #f9fafb;
+			--bg-secondary: #f3f4f6;
+			--card-bg: #ffffff;
+			--card-dark: #1f2937;
+			
+			--text-primary: #1f2937;
+			--text-secondary: #6b7280;
+			--text-tertiary: #9ca3af;
+			--text-light: #f9fafb;
+			
+			--border-light: #e5e7eb;
+			--border-medium: #d1d5db;
+			
+			--shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+			--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+			--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+			--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+			--shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+			--shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+			
+			--radius-sm: 0.25rem;
+			--radius-md: 0.5rem;
+			--radius-lg: 1rem;
+			--radius-xl: 1.5rem;
+			--radius-2xl: 2rem;
+			--radius-full: 9999px;
+			
+			--transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+			--transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+			--transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+			--transition-bounce: 600ms cubic-bezier(0.34, 1.56, 0.64, 1);
+			
+			--gradient-primary: linear-gradient(135deg, var(--primary), var(--primary-light));
+			--gradient-accent: linear-gradient(135deg, var(--accent), var(--accent-light));
+			--gradient-success: linear-gradient(135deg, var(--success), var(--success-light));
+			--gradient-cai: linear-gradient(135deg, var(--cai-color), var(--cai-light));
+			--gradient-darkzone: linear-gradient(135deg, var(--darkzone-blue), #3b82f6);
+			--gradient-starlight: linear-gradient(135deg, var(--starlight), #fbbf24);
+			--gradient-koi: linear-gradient(135deg, var(--koi-orange), #f97316);
+			
+			--glow-primary: 0 0 20px rgba(99, 102, 241, 0.3);
+			--glow-accent: 0 0 20px rgba(236, 72, 153, 0.3);
+			--glow-success: 0 0 20px rgba(16, 185, 129, 0.3);
+			--glow-cai: 0 0 20px rgba(74, 222, 128, 0.3);
+			--glow-darkzone: 0 0 20px rgba(14, 165, 233, 0.3);
+			--glow-starlight: 0 0 20px rgba(253, 224, 71, 0.3);
+		}
+		
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+			-webkit-tap-highlight-color: transparent;
+		}
+		
+		html {
+			scroll-behavior: smooth;
+			overflow-x: hidden;
+		}
+		
+		body {
+			font-family: 'Inter', 'Noto Sans SC', sans-serif;
+			background-color: var(--bg-primary);
+			background-image: 
+				radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.05) 0%, transparent 30%),
+				radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.05) 0%, transparent 30%),
+				radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.8) 0%, transparent 100%);
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			padding: 20px;
+			position: relative;
+			overflow-x: hidden;
+			color: var(--text-primary);
+		}
+		
+		/* ==================== 星空背景效果 ==================== */
+		.stars-container {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			pointer-events: none;
+			z-index: -1;
+			overflow: hidden;
+		}
+		
+		.star {
+			position: absolute;
+			background-color: white;
+			border-radius: 50%;
+			animation: twinkle var(--animation-duration) infinite alternate;
+		}
+		
+		@keyframes twinkle {
+			0%, 100% { opacity: 0.3; }
+			50% { opacity: 1; }
+		}
+		
+		/* ==================== 加载动画系统 ==================== */
+		.loader-container {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(135deg, var(--primary-dark), var(--accent-dark));
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			z-index: 99999;
+			transition: opacity 0.8s var(--transition-base), visibility 0.8s var(--transition-base);
+		}
+		
+		.loader-container.fade-out {
+			opacity: 0;
+			visibility: hidden;
+		}
+		
+		.loader {
+			position: relative;
+			width: 120px;
+			height: 120px;
+			margin-bottom: 30px;
+		}
+		
+		.loader-inner {
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			border: 8px solid transparent;
+			border-top-color: var(--starlight);
+			border-radius: 50%;
+			animation: spin 2s linear infinite;
+		}
+		
+		.loader-inner:nth-child(2) {
+			border: 8px solid transparent;
+			border-bottom-color: var(--accent-light);
+			animation: spin-reverse 1.5s linear infinite;
+		}
+		
+		.loader-inner:nth-child(3) {
+			width: 80%;
+			height: 80%;
+			top: 10%;
+			left: 10%;
+			border: 6px solid transparent;
+			border-left-color: var(--primary-light);
+			animation: spin 1s linear infinite;
+		}
+		
+		@keyframes spin {
+			0% { transform: rotate(0deg); }
+			100% { transform: rotate(360deg); }
+		}
+		
+		@keyframes spin-reverse {
+			0% { transform: rotate(0deg); }
+			100% { transform: rotate(-360deg); }
+		}
+		
+		.loader-text {
+			color: white;
+			font-size: 1.2rem;
+			font-weight: 300;
+			text-align: center;
+			animation: pulse 2s infinite;
+			letter-spacing: 2px;
+			text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+		}
+		
+		@keyframes pulse {
+			0%, 100% { opacity: 0.7; }
+			50% { opacity: 1; }
+		}
+		
+		/* ==================== 主容器和标题 ==================== */
+		.main-container {
+			max-width: 1200px;
+			width: 100%;
+			margin: 0 auto;
+			position: relative;
+			z-index: 10;
+		}
+		
+		.header-section {
+			text-align: center;
+			margin-bottom: 40px;
+			padding: 30px;
+			background: rgba(255, 255, 255, 0.85);
+			backdrop-filter: blur(10px);
+			border-radius: var(--radius-2xl);
+			border: 1px solid rgba(255, 255, 255, 0.2);
+			box-shadow: var(--shadow-xl);
+			position: relative;
+			overflow: hidden;
+		}
+		
+		.header-section::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			height: 5px;
+			background: var(--gradient-primary);
+			animation: gradientFlow 3s infinite linear;
+		}
+		
+		@keyframes gradientFlow {
+			0% { background-position: 0% 50%; }
+			100% { background-position: 100% 50%; }
+		}
+		
+		.main-title {
+			font-size: clamp(2.5rem, 6vw, 4rem);
+			font-weight: 800;
+			background: var(--gradient-primary);
+			-webkit-background-clip: text;
+			background-clip: text;
+			color: transparent;
+			margin-bottom: 10px;
+			letter-spacing: -0.02em;
+			line-height: 1.1;
+			text-shadow: 0 4px 20px rgba(99, 102, 241, 0.1);
+			font-family: 'Playfair Display', serif;
+		}
+		
+		.subtitle {
+			font-size: clamp(1rem, 3vw, 1.3rem);
+			color: var(--text-secondary);
+			font-weight: 300;
+			margin-bottom: 20px;
+			max-width: 600px;
+			margin-left: auto;
+			margin-right: auto;
+			line-height: 1.6;
+		}
+		
+		.year-badge {
+			display: inline-block;
+			background: var(--gradient-accent);
+			color: white;
+			padding: 8px 20px;
+			border-radius: var(--radius-full);
+			font-weight: 600;
+			font-size: 1.1rem;
+			box-shadow: var(--glow-accent);
+			animation: float 3s infinite ease-in-out;
+		}
+		
+		@keyframes float {
+			0%, 100% { transform: translateY(0); }
+			50% { transform: translateY(-10px); }
+		}
+		
+		/* ==================== 输入区域 ==================== */
+		.input-section {
+			max-width: 500px;
+			width: 100%;
+			margin: 0 auto 50px;
+			animation: slideUp 0.8s var(--transition-bounce);
+		}
+		
+		@keyframes slideUp {
+			from {
+				opacity: 0;
+				transform: translateY(40px);
+			}
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+		
+		.input-card {
+			background: var(--card-bg);
+			border-radius: var(--radius-2xl);
+			padding: 30px;
+			box-shadow: var(--shadow-2xl);
+			border: 1px solid rgba(255, 255, 255, 0.3);
+			position: relative;
+			overflow: hidden;
+			transition: all var(--transition-base);
+		}
+		
+		.input-card:hover {
+			transform: translateY(-5px);
+			box-shadow: var(--shadow-2xl), var(--glow-primary);
+		}
+		
+		.input-card::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			height: 4px;
+			background: var(--gradient-primary);
+		}
+		
+		.form-group {
+			margin-bottom: 25px;
+		}
+		
+		.form-label {
+			display: flex;
+			align-items: center;
+			gap: 10px;
+			color: var(--text-secondary);
+			font-size: 1rem;
+			font-weight: 500;
+			margin-bottom: 12px;
+		}
+		
+		.form-label i {
+			color: var(--primary);
+			font-size: 1.2rem;
+		}
+		
+		.name-input {
+			width: 100%;
+			padding: 18px 20px;
+			font-size: 1.1rem;
+			border: 2px solid var(--border-light);
+			border-radius: var(--radius-xl);
+			background: var(--bg-primary);
+			color: var(--text-primary);
+			transition: all var(--transition-base);
+			font-family: inherit;
+		}
+		
+		.name-input:focus {
+			outline: none;
+			border-color: var(--primary);
+			box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+			transform: translateY(-2px);
+		}
+		
+		.name-input::placeholder {
+			color: var(--text-tertiary);
+		}
+		
+		.btn-group {
+			display: flex;
+			flex-direction: column;
+			gap: 15px;
+		}
+		
+		.btn {
+			padding: 18px 24px;
+			border-radius: var(--radius-xl);
+			font-size: 1.1rem;
+			font-weight: 600;
+			border: none;
+			cursor: pointer;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 12px;
+			transition: all var(--transition-base);
+			font-family: inherit;
+			position: relative;
+			overflow: hidden;
+		}
+		
+		.btn::before {
+			content: '';
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			width: 0;
+			height: 0;
+			border-radius: 50%;
+			background: rgba(255, 255, 255, 0.2);
+			transform: translate(-50%, -50%);
+			transition: width 0.6s, height 0.6s;
+		}
+		
+		.btn:hover::before {
+			width: 300px;
+			height: 300px;
+		}
+		
+		.btn-primary {
+			background: var(--gradient-primary);
+			color: white;
+			box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.3);
+		}
+		
+		.btn-primary:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 15px 30px -10px rgba(99, 102, 241, 0.4);
+		}
+		
+		.btn-secondary {
+			background: var(--bg-secondary);
+			color: var(--text-secondary);
+			border: 2px solid var(--border-light);
+		}
+		
+		.btn-secondary:hover {
+			background: #e5e7eb;
+			transform: translateY(-3px);
+			box-shadow: var(--shadow-md);
+		}
+		
+		.tip-message {
+			text-align: center;
+			margin-top: 15px;
+			min-height: 24px;
+			font-size: 0.9rem;
+			transition: all var(--transition-base);
+		}
+		
+		.tip-success {
+			color: var(--success);
+		}
+		
+		.tip-error {
+			color: var(--error);
+		}
+		
+		.tip-info {
+			color: var(--primary);
+		}
+		
+		/* ==================== 信封区域 ==================== */
+		.envelope-section {
+			width: 100%;
+			max-width: 800px;
+			margin: 0 auto 60px;
+			display: none;
+			animation: fadeIn 0.8s var(--transition-bounce);
+		}
+		
+		.envelope-wrapper {
+			position: relative;
+			width: 100%;
+			height: clamp(450px, 85vh, 600px);
+			perspective: 2000px;
+			cursor: pointer;
+		}
+		
+		/* 信封外壳 - 3D效果增强 */
+		.envelope-shell {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(145deg, #e0e7ff, #c7d2fe);
+			border-radius: 25px;
+			z-index: 10;
+			transition: all 0.8s var(--transition-bounce);
+			overflow: hidden;
+			box-shadow: 
+				0 20px 40px -15px rgba(0, 0, 0, 0.15),
+				inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+			transform-style: preserve-3d;
+		}
+		
+		.envelope-shell::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			height: 60px;
+			background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), transparent);
+			border-radius: 25px 25px 0 0;
+		}
+		
+		.envelope-crease {
+			position: absolute;
+			top: 30px;
+			left: 50%;
+			transform: translateX(-50%);
+			width: 80%;
+			height: 20px;
+			background: linear-gradient(90deg, transparent, #94a3b8, transparent);
+			border-radius: 0 0 10px 10px;
+			opacity: 0.3;
+			z-index: 11;
+		}
+		
+		.envelope-seal {
+			position: absolute;
+			top: 50px;
+			left: 50%;
+			transform: translateX(-50%);
+			width: 60%;
+			height: 3px;
+			background: linear-gradient(90deg, transparent, var(--primary), transparent);
+			z-index: 11;
+			filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+		}
+		
+		/* 爱心贴纸 - 增强效果 */
+		.heart-sticker {
+			position: absolute;
+			top: 40px;
+			left: 50%;
+			transform: translateX(-50%) rotate(-8deg);
+			width: 50px;
+			height: 50px;
+			background: var(--gradient-accent);
+			border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+			z-index: 12;
+			cursor: pointer;
+			transition: all var(--transition-base);
+			box-shadow: 
+				0 8px 20px rgba(236, 72, 153, 0.4),
+				inset 0 4px 8px rgba(255, 255, 255, 0.3);
+			animation: heartFloat 4s infinite ease-in-out;
+		}
+		
+		@keyframes heartFloat {
+			0%, 100% { transform: translateX(-50%) rotate(-8deg) translateY(0); }
+			50% { transform: translateX(-50%) rotate(-8deg) translateY(-15px); }
+		}
+		
+		.heart-sticker::before {
+			content: '';
+			position: absolute;
+			top: 10px;
+			left: 10px;
+			right: 10px;
+			bottom: 10px;
+			background: rgba(255, 255, 255, 0.3);
+			border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+			filter: blur(1px);
+		}
+		
+		.heart-sticker:hover {
+			transform: translateX(-50%) rotate(-5deg) scale(1.1);
+			box-shadow: 
+				0 12px 30px rgba(236, 72, 153, 0.6),
+				inset 0 6px 12px rgba(255, 255, 255, 0.4);
+		}
+		
+		/* 信封封面文字 */
+		.envelope-front-text {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%);
+			text-align: center;
+			z-index: 11;
+			pointer-events: none;
+			width: 90%;
+		}
+		
+		.envelope-front-text h2 {
+			font-size: clamp(2rem, 5vw, 3rem);
+			font-weight: 700;
+			color: var(--primary-dark);
+			margin-bottom: 15px;
+			text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+			font-family: 'Dancing Script', cursive;
+			letter-spacing: 1px;
+		}
+		
+		.recipient-name {
+			font-size: clamp(1.5rem, 4vw, 2rem);
+			color: var(--primary);
+			font-weight: 600;
+			display: inline-block;
+			padding: 5px 20px;
+			background: rgba(255, 255, 255, 0.7);
+			border-radius: var(--radius-full);
+			backdrop-filter: blur(5px);
+			margin-top: 10px;
+			box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+		}
+		
+		.swipe-hint {
+			position: absolute;
+			bottom: 40px;
+			left: 50%;
+			transform: translateX(-50%);
+			color: var(--text-secondary);
+			font-size: 0.95rem;
+			z-index: 11;
+			display: flex;
+			align-items: center;
+			gap: 10px;
+			animation: hintBounce 2s infinite;
+			pointer-events: none;
+			background: rgba(255, 255, 255, 0.8);
+			padding: 8px 20px;
+			border-radius: var(--radius-full);
+			backdrop-filter: blur(5px);
+		}
+		
+		@keyframes hintBounce {
+			0%, 100% { transform: translateX(-50%) translateY(0); }
+			50% { transform: translateX(-50%) translateY(-10px); }
+		}
+		
+		/* 信件内容 - 完全重做，解决显示不全问题 */
+		.letter {
+			position: absolute;
+			top: 20px;
+			left: 20px;
+			right: 20px;
+			bottom: 20px;
+			background: linear-gradient(180deg, #fefefe 0%, #f9fafb 100%);
+			border-radius: 20px;
+			z-index: 9;
+			transform: translateY(calc(100% + 40px));
+			opacity: 0;
+			transition: all 0.9s var(--transition-bounce);
+			overflow: hidden;
+			box-shadow: 
+				0 15px 35px -10px rgba(0, 0, 0, 0.15),
+				inset 0 0 0 1px rgba(224, 231, 255, 0.5);
+			display: flex;
+			flex-direction: column;
+		}
+		
+		.letter-header {
+			padding: 25px 30px 15px;
+			background: linear-gradient(135deg, rgba(224, 231, 255, 0.3), rgba(199, 210, 254, 0.1));
+			border-bottom: 2px solid rgba(224, 231, 255, 0.5);
+			position: relative;
+		}
+		
+		.letter-header::after {
+			content: '';
+			position: absolute;
+			bottom: -2px;
+			left: 50%;
+			transform: translateX(-50%);
+			width: 100px;
+			height: 2px;
+			background: var(--gradient-primary);
+		}
+		
+		.letter-date {
+			text-align: right;
+			color: var(--text-secondary);
+			font-size: 0.9rem;
+			font-weight: 500;
+		}
+		
+		.letter-content-wrapper {
+			flex: 1;
+			padding: 0;
+			overflow-y: auto;
+			scrollbar-width: thin;
+			scrollbar-color: var(--primary-light) transparent;
+		}
+		
+		.letter-content-wrapper::-webkit-scrollbar {
+			width: 8px;
+		}
+		
+		.letter-content-wrapper::-webkit-scrollbar-track {
+			background: transparent;
+			margin: 10px 0;
+		}
+		
+		.letter-content-wrapper::-webkit-scrollbar-thumb {
+			background: var(--primary-light);
+			border-radius: 4px;
+			transition: background var(--transition-base);
+		}
+		
+		.letter-content-wrapper::-webkit-scrollbar-thumb:hover {
+			background: var(--primary);
+		}
+		
+		.letter-content {
+			padding: 30px;
+			font-size: 1.05rem;
+			line-height: 1.9;
+			color: var(--text-primary);
+			max-width: 800px;
+			margin: 0 auto;
+		}
+		
+		.letter-greeting {
+			color: var(--primary-dark);
+			font-weight: 600;
+			font-size: 1.3rem;
+			margin-bottom: 25px;
+			padding-bottom: 15px;
+			border-bottom: 2px solid rgba(224, 231, 255, 0.5);
+			font-family: 'Dancing Script', cursive;
+		}
+		
+		.letter-paragraph {
+			margin-bottom: 22px;
+			text-align: justify;
+			text-indent: 2em;
+		}
+		
+		.letter-highlight {
+			background: linear-gradient(120deg, rgba(253, 224, 71, 0.2) 0%, rgba(253, 224, 71, 0) 100%);
+			padding: 2px 8px;
+			border-radius: 4px;
+			font-weight: 500;
+		}
+		
+		.letter-closing {
+			color: var(--primary-dark);
+			font-weight: 600;
+			font-size: 1.2rem;
+			margin: 30px 0 20px;
+			padding-top: 20px;
+			border-top: 2px solid rgba(224, 231, 255, 0.5);
+		}
+		
+		.letter-signature {
+			text-align: right;
+			margin-top: 40px;
+			padding-top: 20px;
+			border-top: 1px dashed var(--border-light);
+		}
+		
+		.signature-name {
+			font-weight: 700;
+			color: var(--primary);
+			font-size: 1.3rem;
+			margin-bottom: 5px;
+			font-family: 'Dancing Script', cursive;
+		}
+		
+		.signature-date {
+			color: var(--text-secondary);
+			font-size: 0.95rem;
+		}
+		
+		/* 信封打开状态 */
+		.envelope-wrapper.open .letter {
+			transform: translateY(0);
+			opacity: 1;
+		}
+		
+		.envelope-wrapper.open .envelope-shell {
+			opacity: 0.3;
+			transform: translateY(-40px) scale(0.92);
+			filter: blur(2px);
+		}
+		
+		.envelope-wrapper.open .heart-sticker {
+			transform: translateX(-50%) rotate(10deg) scale(0.9);
+			animation: none;
+		}
+		
+		.envelope-wrapper.open .swipe-hint {
+			opacity: 0;
+			visibility: hidden;
+		}
+		
+		/* ==================== 粒子效果系统 ==================== */
+		.particles-container {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			pointer-events: none;
+			z-index: 5;
+		}
+		
+		.particle {
+			position: absolute;
+			border-radius: 50%;
+			pointer-events: none;
+			opacity: 0;
+		}
+		
+		/* ==================== 弹窗系统 ==================== */
+		.popup-overlay {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba(0, 0, 0, 0.5);
+			backdrop-filter: blur(10px);
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			z-index: 10000;
+			opacity: 0;
+			visibility: hidden;
+			transition: all var(--transition-base);
+			padding: 20px;
+		}
+		
+		.popup-overlay.active {
+			opacity: 1;
+			visibility: visible;
+		}
+		
+		.popup-container {
+			background: var(--card-bg);
+			border-radius: var(--radius-2xl);
+			width: 100%;
+			max-width: 500px;
+			max-height: 90vh;
+			display: flex;
+			flex-direction: column;
+			overflow: hidden;
+			box-shadow: var(--shadow-2xl);
+			transform: translateY(30px) scale(0.95);
+			transition: all 0.5s var(--transition-bounce);
+			border: 1px solid rgba(255, 255, 255, 0.2);
+		}
+		
+		.popup-overlay.active .popup-container {
+			transform: translateY(0) scale(1);
+		}
+		
+		.popup-header {
+			padding: 25px 30px 20px;
+			background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+			color: white;
+			position: relative;
+			overflow: hidden;
+		}
+		
+		.popup-header::before {
+			content: '';
+			position: absolute;
+			top: -50%;
+			left: -50%;
+			width: 200%;
+			height: 200%;
+			background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+			animation: rotate 20s linear infinite;
+		}
+		
+		@keyframes rotate {
+			from { transform: rotate(0deg); }
+			to { transform: rotate(360deg); }
+		}
+		
+		.popup-title {
+			font-size: 1.8rem;
+			font-weight: 700;
+			margin-bottom: 8px;
+			position: relative;
+			z-index: 1;
+			display: flex;
+			align-items: center;
+			gap: 15px;
+		}
+		
+		.popup-title i {
+			font-size: 2rem;
+		}
+		
+		.popup-subtitle {
+			font-size: 1rem;
+			font-weight: 300;
+			opacity: 0.9;
+			position: relative;
+			z-index: 1;
+		}
+		
+		.popup-content {
+			flex: 1;
+			padding: 30px;
+			overflow-y: auto;
+			scrollbar-width: thin;
+			scrollbar-color: var(--primary-light) transparent;
+		}
+		
+		.popup-content::-webkit-scrollbar {
+			width: 6px;
+		}
+		
+		.popup-content::-webkit-scrollbar-thumb {
+			background: var(--primary-light);
+			border-radius: 3px;
+		}
+		
+		.popup-message {
+			font-size: 1.05rem;
+			line-height: 1.8;
+			color: var(--text-primary);
+		}
+		
+		.popup-message p {
+			margin-bottom: 20px;
+		}
+		
+		.popup-footer {
+			padding: 20px 30px 25px;
+			border-top: 1px solid var(--border-light);
+			display: flex;
+			gap: 15px;
+		}
+		
+		.popup-btn {
+			flex: 1;
+			padding: 15px;
+			border-radius: var(--radius-lg);
+			border: none;
+			font-weight: 600;
+			font-size: 1rem;
+			cursor: pointer;
+			transition: all var(--transition-base);
+			font-family: inherit;
+		}
+		
+		.popup-btn-primary {
+			background: var(--gradient-primary);
+			color: white;
+		}
+		
+		.popup-btn-primary:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+		}
+		
+		.popup-btn-secondary {
+			background: var(--bg-secondary);
+			color: var(--text-secondary);
+			border: 1px solid var(--border-light);
+		}
+		
+		.popup-btn-secondary:hover {
+			background: #e5e7eb;
+			transform: translateY(-2px);
+		}
+		
+		/* ==================== 特殊弹窗变体 ==================== */
+		.confession-popup .popup-header {
+			background: var(--gradient-accent);
+		}
+		
+		.cai-popup .popup-header {
+			background: var(--gradient-cai);
+		}
+		
+		.darkzone-popup .popup-header {
+			background: var(--gradient-darkzone);
+		}
+		
+		.starlight-popup .popup-header {
+			background: var(--gradient-starlight);
+		}
+		
+		.koi-popup .popup-header {
+			background: var(--gradient-koi);
+		}
+		
+		/* ==================== 彩蛋展示区 ==================== */
+		.easter-eggs-section {
+			width: 100%;
+			max-width: 1000px;
+			margin: 0 auto 60px;
+			display: none;
+		}
+		
+		.easter-eggs-title {
+			text-align: center;
+			font-size: 2.2rem;
+			font-weight: 700;
+			margin-bottom: 40px;
+			background: var(--gradient-primary);
+			-webkit-background-clip: text;
+			background-clip: text;
+			color: transparent;
+		}
+		
+		.eggs-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+			gap: 25px;
+		}
+		
+		.egg-card {
+			background: var(--card-bg);
+			border-radius: var(--radius-xl);
+			padding: 25px;
+			box-shadow: var(--shadow-lg);
+			border: 1px solid var(--border-light);
+			transition: all var(--transition-base);
+			cursor: pointer;
+			position: relative;
+			overflow: hidden;
+		}
+		
+		.egg-card:hover {
+			transform: translateY(-10px);
+			box-shadow: var(--shadow-2xl);
+		}
+		
+		.egg-card::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			height: 4px;
+			background: var(--gradient-primary);
+			transform: scaleX(0);
+			transition: transform var(--transition-base);
+		}
+		
+		.egg-card:hover::before {
+			transform: scaleX(1);
+		}
+		
+		.egg-icon {
+			width: 60px;
+			height: 60px;
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			margin-bottom: 20px;
+			font-size: 1.8rem;
+			color: white;
+		}
+		
+		.egg-title {
+			font-size: 1.3rem;
+			font-weight: 600;
+			margin-bottom: 10px;
+			color: var(--text-primary);
+		}
+		
+		.egg-desc {
+			color: var(--text-secondary);
+			font-size: 0.95rem;
+			line-height: 1.6;
+		}
+		
+		/* ==================== 音乐播放器 ==================== */
+		.music-player {
+			position: fixed;
+			bottom: 30px;
+			right: 30px;
+			width: 60px;
+			height: 60px;
+			background: var(--gradient-primary);
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: white;
+			font-size: 1.5rem;
+			cursor: pointer;
+			z-index: 100;
+			box-shadow: var(--shadow-lg);
+			transition: all var(--transition-base);
+		}
+		
+		.music-player:hover {
+			transform: scale(1.1);
+			box-shadow: var(--shadow-xl), var(--glow-primary);
+		}
+		
+		.music-player.playing .fa-play {
+			display: none;
+		}
+		
+		.music-player.playing .fa-pause {
+			display: block;
+		}
+		
+		.music-player:not(.playing) .fa-pause {
+			display: none;
+		}
+		
+		/* ==================== 返回顶部按钮 ==================== */
+		.back-to-top {
+			position: fixed;
+			bottom: 100px;
+			right: 30px;
+			width: 50px;
+			height: 50px;
+			background: var(--gradient-accent);
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: white;
+			font-size: 1.3rem;
+			cursor: pointer;
+			z-index: 100;
+			box-shadow: var(--shadow-lg);
+			opacity: 0;
+			visibility: hidden;
+			transform: translateY(20px);
+			transition: all var(--transition-base);
+		}
+		
+		.back-to-top.visible {
+			opacity: 1;
+			visibility: visible;
+			transform: translateY(0);
+		}
+		
+		.back-to-top:hover {
+			transform: translateY(-5px);
+			box-shadow: var(--shadow-xl), var(--glow-accent);
+		}
+		
+		/* ==================== 页脚 ==================== */
+		.footer {
+			text-align: center;
+			padding: 30px 0;
+			color: var(--text-secondary);
+			font-size: 0.9rem;
+			width: 100%;
+			border-top: 1px solid var(--border-light);
+			margin-top: 30px;
+		}
+		
+		.footer-content {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 15px;
+		}
+		
+		.footer-love {
+			color: var(--accent);
+			animation: heartbeat 1.5s infinite;
+		}
+		
+		@keyframes heartbeat {
+			0%, 100% { transform: scale(1); }
+			50% { transform: scale(1.1); }
+		}
+		
+		/* ==================== 响应式设计 ==================== */
+		@media (max-width: 768px) {
+			.main-title {
+				font-size: 2.5rem;
+			}
+			
+			.input-card {
+				padding: 25px;
+			}
+			
+			.envelope-wrapper {
+				height: clamp(400px, 80vh, 500px);
+			}
+			
+			.letter-content {
+				padding: 20px;
+				font-size: 1rem;
+			}
+			
+			.popup-container {
+				max-width: 95%;
+			}
+			
+			.eggs-grid {
+				grid-template-columns: 1fr;
+			}
+			
+			.music-player {
+				bottom: 20px;
+				right: 20px;
+			}
+			
+			.back-to-top {
+				bottom: 90px;
+				right: 20px;
+			}
+		}
+		
+		@media (max-width: 480px) {
+			body {
+				padding: 15px;
+			}
+			
+			.header-section {
+				padding: 20px;
+			}
+			
+			.main-title {
+				font-size: 2rem;
+			}
+			
+			.input-card {
+				padding: 20px;
+			}
+			
+			.btn {
+				padding: 16px 20px;
+			}
+			
+			.envelope-wrapper {
+				height: 450px;
+			}
+			
+			.letter {
+				top: 15px;
+				left: 15px;
+				right: 15px;
+				bottom: 15px;
+			}
+			
+			.letter-content {
+				padding: 15px;
+			}
+			
+			.popup-content {
+				padding: 20px;
+			}
+		}
+		
+		/* ==================== 动画类 ==================== */
+		.fade-in {
+			animation: fadeIn 0.8s var(--transition-bounce);
+		}
+		
+		.slide-up {
+			animation: slideUp 0.8s var(--transition-bounce);
+		}
+		
+		.bounce {
+			animation: bounce 2s infinite;
+		}
+		
+		@keyframes bounce {
+			0%, 100% { transform: translateY(0); }
+			50% { transform: translateY(-15px); }
+		}
+		
+		.pulse {
+			animation: pulse 2s infinite;
+		}
+		
+		.shake {
+			animation: shake 0.5s;
+		}
+		
+		@keyframes shake {
+			0%, 100% { transform: translateX(0); }
+			10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+			20%, 40%, 60%, 80% { transform: translateX(5px); }
+		}
+		
+		/* ==================== 特殊效果 ==================== */
+		.glow {
+			filter: drop-shadow(0 0 10px currentColor);
+		}
+		
+		.text-glow {
+			text-shadow: 0 0 20px currentColor;
+		}
+		
+		/* ==================== 工具类 ==================== */
+		.hidden {
+			display: none !important;
+		}
+		
+		.visible {
+			display: block !important;
+		}
+		
+		.flex-center {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		
+		.text-center {
+			text-align: center;
+		}
+		
+		.full-width {
+			width: 100%;
+		}
+		
+		.mb-20 {
+			margin-bottom: 20px;
+		}
+		
+		.mb-30 {
+			margin-bottom: 30px;
+		}
+		
+		.mt-20 {
+			margin-top: 20px;
+		}
+		
+		.mt-30 {
+			margin-top: 30px;
+		}
+		
+		/* ==================== 主题颜色类 ==================== */
+		.theme-primary {
+			color: var(--primary);
+		}
+		
+		.theme-accent {
+			color: var(--accent);
+		}
+		
+		.theme-success {
+			color: var(--success);
+		}
+		
+		.theme-cai {
+			color: var(--cai-color);
+		}
+		
+		.bg-gradient-primary {
+			background: var(--gradient-primary);
+		}
+		
+		.bg-gradient-accent {
+			background: var(--gradient-accent);
+		}
+		
+		.bg-gradient-cai {
+			background: var(--gradient-cai);
+		}
+	</style>
+</head>
+<body>
+	<!-- 星空背景 -->
+	<div class="stars-container" id="starsContainer"></div>
+	
+	<!-- 加载动画 -->
+	<div class="loader-container" id="loaderContainer">
+		<div class="loader">
+			<div class="loader-inner"></div>
+			<div class="loader-inner"></div>
+			<div class="loader-inner"></div>
+		</div>
+		<div class="loader-text">加载元旦魔法中...</div>
+	</div>
+	
+	<!-- 粒子效果容器 -->
+	<div class="particles-container" id="particlesContainer"></div>
+	
+<!-- 音乐播放器 -->
+<div class="music-player" id="musicPlayer">
+    <i class="fa fa-play"></i>
+    <i class="fa fa-pause"></i>
+    <audio id="bgMusic" loop>
+        <source src="一点点.mp3" type="audio/mpeg">
+</div>
+
+	
+	<!-- 返回顶部按钮 -->
+	<div class="back-to-top" id="backToTop">
+		<i class="fa fa-arrow-up"></i>
+	</div>
+	
+	<!-- 主容器 -->
+	<div class="main-container">
+		<!-- 标题区域 -->
+		<header class="header-section fade-in">
+			<h1 class="main-title">元旦·超时空祝福信封</h1>
+			<p class="subtitle">输入收件人姓名，解锁专属定制祝福，发现隐藏彩蛋惊喜！</p>
+			<div class="year-badge">2026</div>
+		</header>
+		
+		<!-- 输入区域 -->
+		<section class="input-section" id="inputSection">
+			<div class="input-card">
+				<div class="form-group">
+					<label class="form-label" for="recipientName">
+						<i class="fa fa-user-circle"></i> 收件人姓名
+					</label>
+					<input 
+						type="text" 
+						id="recipientName" 
+						class="name-input"
+						placeholder="请输入收件人姓名"
+						autocomplete="off"
+						maxlength="20"
+					>
+				</div>
+				
+				<div class="btn-group">
+					<button id="submitBtn" class="btn btn-primary">
+						<i class="fa fa-unlock-alt"></i> 解锁专属祝福
+					</button>
+					<button id="resetBtn" class="btn btn-secondary" style="display: none;">
+						<i class="fa fa-refresh"></i> 重新输入
+					</button>
+				</div>
+				
+				<div class="tip-message" id="tipMessage"></div>
+				
+				<!-- 彩蛋提示 -->
+				<div class="mt-20 text-center">
+					<p style="color: var(--text-tertiary); font-size: 0.9rem;">
+						<i class="fa fa-lightbulb-o theme-accent"></i> 
+						提示：尝试输入特殊关键词发现隐藏彩蛋！
+					</p>
+				</div>
+			</div>
+		</section>
+		
+		<!-- 信封区域 -->
+		<section class="envelope-section" id="envelopeSection">
+			<div class="envelope-wrapper" id="envelopeWrapper">
+				<div class="envelope-shell">
+					<div class="envelope-crease"></div>
+					<div class="envelope-seal"></div>
+					<div class="heart-sticker" id="heartSticker"></div>
+					
+					<div class="envelope-front-text">
+						<h2>元旦快乐</h2>
+						<p>致我亲爱的：<span class="recipient-name" id="displayName">朋友</span></p>
+					</div>
+					
+					<div class="swipe-hint">
+						<i class="fa fa-hand-pointer-o"></i> 点击或上滑开启信封
+					</div>
+				</div>
+				
+				<!-- 信件内容 -->
+				<div class="letter">
+					<div class="letter-header">
+						<div class="letter-date">2025年12月31日</div>
+					</div>
+					
+					<div class="letter-content-wrapper">
+						<div class="letter-content">
+							<div class="letter-greeting" id="letterGreeting">亲爱的朋友：</div>
+							
+							<div id="letterContent">
+								<!-- 动态内容将由JavaScript填充 -->
+							</div>
+							
+							<div class="letter-closing" id="letterClosing">祝元旦快乐！</div>
+							
+							<div class="letter-signature">
+								<div class="signature-name" id="signatureName">你的朋友</div>
+								<div class="signature-date">2025年12月31日</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<!-- 操作按钮 -->
+			<div class="flex-center mt-30" style="gap: 15px;">
+				<button id="closeEnvelopeBtn" class="btn btn-secondary" style="display: none;">
+					<i class="fa fa-envelope"></i> 收起信封
+				</button>
+				<button id="showEasterEggsBtn" class="btn btn-primary">
+					<i class="fa fa-gift"></i> 查看所有彩蛋
+				</button>
+			</div>
+		</section>
+		
+		<!-- 彩蛋展示区 -->
+		<section class="easter-eggs-section" id="easterEggsSection">
+			<h2 class="easter-eggs-title">隐藏彩蛋库</h2>
+			
+			<div class="eggs-grid" id="eggsGrid">
+				<!-- 彩蛋卡片将由JavaScript动态生成 -->
+			</div>
+			
+			<div class="text-center mt-30">
+				<button id="backToEnvelopeBtn" class="btn btn-secondary">
+					<i class="fa fa-arrow-left"></i> 返回信封
+				</button>
+			</div>
+		</section>
+	</div>
+	
+	<!-- 页脚 -->
+	<footer class="footer">
+		<div class="footer-content">
+			<p>Made with <i class="fa fa-heart footer-love"></i> for 2026 New Year</p>
+			<p>© 2025-2026 元旦祝福信封系统 | 所有祝福发自真心</p>
+			<p style="font-size: 0.8rem; opacity: 0.7;">发现 <span id="eggCount">0</span> 个彩蛋</p>
+		</div>
+	</footer>
+	
+	<!-- ==================== 弹窗系统 ==================== -->
+	<!-- 通用祝福弹窗 -->
+	<div class="popup-overlay" id="generalPopup">
+		<div class="popup-container">
+			<div class="popup-header">
+				<h2 class="popup-title">
+					<i class="fa fa-heart"></i> 元旦快乐！
+				</h2>
+				<p class="popup-subtitle">专属祝福已送达</p>
+			</div>
+			<div class="popup-content">
+				<div class="popup-message" id="generalPopupMessage">
+					<!-- 内容由JavaScript填充 -->
+				</div>
+			</div>
+			<div class="popup-footer">
+				<button class="popup-btn popup-btn-primary" id="closeGeneralPopupBtn">
+					收下祝福
+				</button>
+				<button class="popup-btn popup-btn-secondary" id="shareGeneralPopupBtn">
+					<i class="fa fa-share"></i> 分享祝福
+				</button>
+			</div>
+		</div>
+	</div>
+	
+	<!-- 表白信弹窗 -->
+	<div class="popup-overlay confession-popup" id="confessionPopup">
+		<div class="popup-container">
+			<div class="popup-header">
+				<h2 class="popup-title">
+					<i class="fa fa-heart"></i> 致天娇的悄悄话
+				</h2>
+				<p class="popup-subtitle">藏在心底的声音</p>
+			</div>
+			<div class="popup-content">
+				<div class="popup-message">
+					<p>亲爱的天娇：</p>
+					<p>写下这些话的时候，我纠结了很久，怕太唐突，又怕错过告诉你的机会。</p>
+					<p>从你坐在我前桌的那天起，我的视线就总忍不住被你吸引。你认真听讲时微微皱眉的样子，和同学说笑时灿烂的笑容，甚至被老师点名时有点紧张的小表情，都悄悄记在了我的心里。</p>
+					<p>我喜欢和你一起讨论题目时的专注，喜欢听你分享日常时的温柔，更喜欢和你一起玩暗区突围的快乐——就算你总被淘汰，却依然保持着乐观的样子，真的特别可爱。你不知道，每次我帮你捡装备、带你跑图的时候，都希望这样的时光能再久一点。</p>
+					<p>换座位之后，我总忍不住回头看你的方向，想知道你是不是在认真学习，是不是又和好朋友在说笑。我发现自己越来越在意你，在意你的情绪，在意你的一举一动，这种感觉让我明白，我对你的喜欢，已经超出了普通同学的情谊。</p>
+					<p>我知道现在我们的主要任务是学习，所以我不想因为这份心意打扰到你。只是想在这个特别的日子里，告诉你我的真心：天娇，我喜欢你。</p>
+					<p>不管你对我是什么感觉，我都会一直默默支持你，希望你永远开心、永远优秀。如果未来有机会，我想和你一起进步，一起奔赴更好的明天。</p>
+					<p style="text-align: right; margin-top: 30px;">
+						<strong>一直关注你的：吴俊豪</strong><br>
+						<span style="font-size: 0.9rem; color: var(--text-secondary);">2025年12月31日</span>
+					</p>
+				</div>
+			</div>
+			<div class="popup-footer">
+				<button class="popup-btn popup-btn-primary" id="closeConfessionPopupBtn">
+					珍藏这份心意
+				</button>
+			</div>
+		</div>
+	</div>
+	
+	<!-- 蔡好晴专属弹窗 -->
+	<div class="popup-overlay cai-popup" id="caiPopup">
+		<div class="popup-container">
+			<div class="popup-header">
+				<h2 class="popup-title">
+					<i class="fa fa-leaf"></i> 致好晴的元旦心里话
+				</h2>
+				<p class="popup-subtitle">真诚的祝福与感谢</p>
+			</div>
+			<div class="popup-content">
+				<div class="popup-message">
+					<p>好晴：</p>
+					<p>写下这些话的时候，心里其实挺多感慨的。还记得之前鼓起勇气向你表白，虽然最后没能如愿，但我从来没有后悔过那一刻的坦诚。</p>
+					<p>我知道，感情的事情不能勉强，你的选择我完全尊重。其实想想，能认识你、了解你，就已经是很幸运的事情了。你性格里的开朗、善良，还有对待事情的认真劲儿，都让我觉得特别难得，也悄悄影响着我。</p>
+					<p>这段时间我也想了很多，虽然没能成为你喜欢的人，但我还是希望能以朋友的身份，真心祝福你。元旦到了，新的一年也来了，愿你能一直保持这份纯粹和快乐，学业上能顺顺利利，遇到的难题都能迎刃而解，考出自己满意的成绩。</p>
+					<p>生活里，愿你身边总有好朋友陪伴，家人安康和睦，每天都能拥有简单的幸福感。也希望你能遇到那个真正懂得珍惜你、欣赏你，能和你并肩同行的人，一起奔赴更美好的未来。</p>
+					<p>至于我，我会把这份喜欢悄悄藏在心里，转化为前进的动力，努力让自己变得更优秀。以后如果有需要，我依然是那个愿意倾听、愿意帮忙的朋友。</p>
+					<p>愿你新的一年，平安喜乐，万事顺意，一切都好。</p>
+					<p style="text-align: right; margin-top: 30px;">
+						<strong>一直为你祝福的：俊豪</strong><br>
+						<span style="font-size: 0.9rem; color: var(--text-secondary);">2025年12月31日</span>
+					</p>
+				</div>
+			</div>
+			<div class="popup-footer">
+				<button class="popup-btn popup-btn-primary" id="closeCaiPopupBtn">
+					珍藏这份祝福
+				</button>
+			</div>
+		</div>
+	</div>
+	
+	<!-- 暗区突围弹窗 -->
+	<div class="popup-overlay darkzone-popup" id="darkzonePopup">
+		<div class="popup-container">
+			<div class="popup-header">
+				<h2 class="popup-title">
+					<i class="fa fa-crosshairs"></i> 暗区突围专属祝福
+				</h2>
+				<p class="popup-subtitle">战友的最高祝福</p>
+			</div>
+			<div class="popup-content">
+				<div class="popup-message">
+					<p>亲爱的战友：</p>
+					<p>在暗区的战场上，我们是彼此最可靠的队友。新的一年，愿我们的配合更加默契！</p>
+					<ul style="padding-left: 20px; margin: 20px 0;">
+						<li style="margin-bottom: 10px;">🎯 raids 次次出金，装备全是满改！</li>
+						<li style="margin-bottom: 10px;">🏃 跑图不遇老六，撤离永远顺利！</li>
+						<li style="margin-bottom: 10px;">🎒 背包格子够用，保险箱塞满高价值！</li>
+						<li style="margin-bottom: 10px;">👥 和战友开黑永远吃鸡，暗区之路一路畅通！</li>
+						<li>🔥 成为暗区最让人敬畏的传奇玩家！</li>
+					</ul>
+					<p>愿新的一年，我们在暗区的每一次行动都能满载而归！</p>
+					<p style="text-align: right; margin-top: 30px;">
+						<strong>你的战友：吴俊豪</strong><br>
+						<span style="font-size: 0.9rem; color: var(--text-secondary);">2025年12月31日</span>
+					</p>
+				</div>
+			</div>
+			<div class="popup-footer">
+				<button class="popup-btn popup-btn-primary" id="closeDarkzonePopupBtn">
+					收下祝福，开冲！
+				</button>
+			</div>
+		</div>
+	</div>
+	
+	<!-- 星光祝福弹窗 -->
+	<div class="popup-overlay starlight-popup" id="starlightPopup">
+		<div class="popup-container">
+			<div class="popup-header">
+				<h2 class="popup-title">
+					<i class="fa fa-star"></i> 星光浪漫彩蛋
+				</h2>
+				<p class="popup-subtitle">愿你的世界星光璀璨</p>
+			</div>
+			<div class="popup-content">
+				<div class="popup-message">
+					<p>亲爱的朋友：</p>
+					<p>当夜幕降临，星空闪烁，每一颗星星都在诉说着祝福。</p>
+					<p style="text-align: center; font-size: 1.2rem; margin: 20px 0; color: var(--starlight);">
+						✨ 愿你的世界星光璀璨 ✨<br>
+						✨ 愿你的生活充满奇迹 ✨<br>
+						✨ 愿你的梦想照亮前路 ✨
+					</p>
+					<p>新的一年，愿你像星星一样闪耀，像月光一样温柔，像银河一样浩瀚。无论遇到什么困难，都记得抬头看看星空——那里有无数的光芒在为你加油。</p>
+					<p>愿星光永远照耀你的道路，愿你的每一个夜晚都充满美好的梦境。</p>
+					<p style="text-align: right; margin-top: 30px;">
+						<strong>为你摘星的：吴俊豪</strong><br>
+						<span style="font-size: 0.9rem; color: var(--text-secondary);">2025年12月31日</span>
+					</p>
+				</div>
+			</div>
+			<div class="popup-footer">
+				<button class="popup-btn popup-btn-primary" id="closeStarlightPopupBtn">
+					收下星光祝福
+				</button>
+			</div>
+		</div>
+	</div>
+	
+	<!-- 更多弹窗会根据需要动态创建 -->
+	
+	<!-- ==================== JavaScript 部分 ==================== -->
+	<script>
+		// ============= 全局配置和常量 =============
+		const CONFIG = {
+			TARGET_NAME: "吴天娇",
+			SECRET_KEY: "Love you",
+			CAI_NAME: "蔡好晴",
+			DEVELOPER_NAME: "吴俊豪",
+			
+			// 彩蛋关键词映射
+			EASTER_EGGS: {
+				// 核心彩蛋
+				'love 2025~2026': 'confession',
+				'蔡好晴': 'cai',
+				'暗区突围': 'darkzone',
+				'暗区': 'darkzone',
+				'11月21号': 'memory',
+				'11月21日': 'memory',
+				'换座位': 'memory',
+				'前后桌': 'memory',
+				
+				// 祝福彩蛋
+				'元旦快乐': 'newyear',
+				'新年快乐': 'newyear',
+				'2026': 'newyear',
+				'游戏搭档': 'gamepartner',
+				'游戏伙伴': 'gamepartner',
+				'开黑': 'gamepartner',
+				'学霸': 'study',
+				'学习加油': 'study',
+				'考试': 'study',
+				'友谊长存': 'friendship',
+				'好朋友': 'friendship',
+				'友谊': 'friendship',
+				'星光': 'starlight',
+				'星星': 'starlight',
+				'星空': 'starlight',
+				'锦鲤': 'koi',
+				'好运': 'koi',
+				'幸运': 'koi',
+				'老六': 'sixer',
+				'暗区老六': 'sixer',
+				'新年愿望': 'wish',
+				'许愿': 'wish',
+				'愿望': 'wish',
+				
+				// 特殊彩蛋
+				'吴俊豪': 'reverse',
+				'开发者': 'developer',
+				'彩蛋': 'eggs',
+				'隐藏': 'eggs',
+				'秘密': 'eggs'
+			},
+			
+			// 通用祝福语库
+			BLESSINGS: [
+				"愿你新的一年，成绩节节高，笑容天天有，烦恼全跑掉！",
+				"元旦快乐！愿你像小星星一样，眼里有光，心里有爱，事事顺心～",
+				"新岁启封，愿你学业进步，朋友相伴，每天都过得充实又快乐！",
+				"祝你元旦开心！难题都能解开，好运常伴左右，生活甜滋滋～",
+				"新的一年，愿你保持热爱，奔赴山海，学业和快乐都不辜负！",
+				"元旦快乐呀！愿你被世界温柔以待，每天都有新惊喜，成绩蹭蹭涨！",
+				"愿你新岁长安，喜乐无忧，考试顺利，和好朋友天天开心在一起～",
+				"新的一年，愿你像小太阳一样，充满活力，照亮自己，温暖他人！",
+				"元旦佳节，祝你学业精进，笑容明朗，所有美好都如期而至！",
+				"愿你新的一年，烦恼清零，快乐满格，成绩优异，万事顺意！",
+				"元旦快乐！愿你在成长的路上，收获满满，不负韶华，不负自己～",
+				"新岁伊始，愿你眼里有星光，脚下有力量，未来有方向，事事皆顺心！",
+				"祝你元旦开心！学习轻松，玩耍尽兴，和家人幸福美满，平安喜乐～",
+				"愿你新的一年，难题都让路，好运常相伴，每天都过得有滋有味！",
+				"元旦快乐！愿你保持好奇，继续探索，学业和生活都多姿多彩～",
+				"新的一年，愿你被好运包围，被快乐环绕，成绩一路开挂，事事如意！",
+				"愿你元旦快乐，笑容灿烂，学业进步，和小伙伴们友谊长存！",
+				"新岁启封，愿你健康成长，快乐学习，所有愿望都能实现～",
+				"祝你元旦开心！愿你像春天的花朵，茁壮成长，绽放最美的光彩！",
+				"新的一年，愿你烦恼少少，快乐多多，成绩棒棒，生活甜甜～"
+			],
+			
+			// 彩蛋详细配置
+			EGG_DETAILS: {
+				confession: {
+					title: "表白信",
+					icon: "fa-heart",
+					color: "accent",
+					description: "致***的悄悄话，藏在心底的声音"
+				},
+				cai: {
+					title: "蔡好晴专属",
+					icon: "fa-leaf",
+					color: "cai",
+					description: "特别的祝福给特别的你"
+				},
+				darkzone: {
+					title: "暗区突围",
+					icon: "fa-crosshairs",
+					color: "darkzone",
+					description: "战友的最高祝福，战场见！"
+				},
+				memory: {
+					title: "回忆彩蛋",
+					icon: "fa-clock-o",
+					color: "primary",
+					description: "11月21日的特别记忆"
+				},
+				newyear: {
+					title: "双倍祝福",
+					icon: "fa-gift",
+					color: "success",
+					description: "双倍幸运，双倍快乐！"
+				},
+				gamepartner: {
+					title: "游戏搭档",
+					icon: "fa-users",
+					color: "primary",
+					description: "最佳队友，默契满分"
+				},
+				study: {
+					title: "学霸模式",
+					icon: "fa-graduation-cap",
+					color: "success",
+					description: "学神附体，考试必胜"
+				},
+				friendship: {
+					title: "友谊长存",
+					icon: "fa-handshake-o",
+					color: "primary",
+					description: "永远的伙伴，永远的友谊"
+				},
+				starlight: {
+					title: "星光祝福",
+					icon: "fa-star",
+					color: "warning",
+					description: "愿你的世界星光璀璨"
+				},
+				koi: {
+					title: "锦鲤附体",
+					icon: "fa-tint",
+					color: "koi",
+					description: "好运加持，万事顺利"
+				},
+				sixer: {
+					title: "老六祝福",
+					icon: "fa-user-secret",
+					color: "darkzone",
+					description: "暗区最强老六就是你"
+				},
+				wish: {
+					title: "新年愿望",
+					icon: "fa-birthday-cake",
+					color: "accent",
+					description: "许下心愿，一定实现"
+				},
+				reverse: {
+					title: "反向祝福",
+					icon: "fa-refresh",
+					color: "primary",
+					description: "来自收件人的回赠祝福"
+				},
+				developer: {
+					title: "开发者彩蛋",
+					icon: "fa-code",
+					color: "primary",
+					description: "发现系统的秘密"
+				},
+				eggs: {
+					title: "彩蛋库",
+					icon: "fa-egg",
+					color: "accent",
+					description: "所有隐藏彩蛋一览"
+				}
+			}
+		};
+		
+		// ============= 全局状态管理 =============
+		const STATE = {
+			currentUser: null,
+			isEnvelopeOpen: false,
+			activePopup: null,
+			discoveredEggs: new Set(),
+			musicPlaying: false,
+			isMobile: /iPhone|iPad|iPod|Android/i.test(navigator.userAgent),
+			touchStartY: 0,
+			isDragging: false,
+			lastHeartClick: 0,
+			longPressTimer: null,
+			envelopeClickCount: 0
+		};
+		
+		// ============= DOM元素缓存 =============
+		const DOM = {
+			// 主要容器
+			loaderContainer: document.getElementById('loaderContainer'),
+			starsContainer: document.getElementById('starsContainer'),
+			particlesContainer: document.getElementById('particlesContainer'),
+			
+			// 主要区域
+			inputSection: document.getElementById('inputSection'),
+			envelopeSection: document.getElementById('envelopeSection'),
+			easterEggsSection: document.getElementById('easterEggsSection'),
+			
+			// 输入相关
+			recipientInput: document.getElementById('recipientName'),
+			submitBtn: document.getElementById('submitBtn'),
+			resetBtn: document.getElementById('resetBtn'),
+			tipMessage: document.getElementById('tipMessage'),
+			
+			// 信封相关
+			envelopeWrapper: document.getElementById('envelopeWrapper'),
+			heartSticker: document.getElementById('heartSticker'),
+			displayName: document.getElementById('displayName'),
+			letterContent: document.getElementById('letterContent'),
+			letterGreeting: document.getElementById('letterGreeting'),
+			letterClosing: document.getElementById('letterClosing'),
+			signatureName: document.getElementById('signatureName'),
+			closeEnvelopeBtn: document.getElementById('closeEnvelopeBtn'),
+			
+			// 彩蛋相关
+			eggsGrid: document.getElementById('eggsGrid'),
+			showEasterEggsBtn: document.getElementById('showEasterEggsBtn'),
+			backToEnvelopeBtn: document.getElementById('backToEnvelopeBtn'),
+			eggCount: document.getElementById('eggCount'),
+			
+			// 音乐相关
+			musicPlayer: document.getElementById('musicPlayer'),
+			bgMusic: document.getElementById('bgMusic'),
+			
+			// 返回顶部
+			backToTop: document.getElementById('backToTop'),
+			
+			// 弹窗
+			generalPopup: document.getElementById('generalPopup'),
+			generalPopupMessage: document.getElementById('generalPopupMessage'),
+			closeGeneralPopupBtn: document.getElementById('closeGeneralPopupBtn'),
+			shareGeneralPopupBtn: document.getElementById('shareGeneralPopupBtn'),
+			
+			confessionPopup: document.getElementById('confessionPopup'),
+			closeConfessionPopupBtn: document.getElementById('closeConfessionPopupBtn'),
+			
+			caiPopup: document.getElementById('caiPopup'),
+			closeCaiPopupBtn: document.getElementById('closeCaiPopupBtn'),
+			
+			darkzonePopup: document.getElementById('darkzonePopup'),
+			closeDarkzonePopupBtn: document.getElementById('closeDarkzonePopupBtn'),
+			
+			starlightPopup: document.getElementById('starlightPopup'),
+			closeStarlightPopupBtn: document.getElementById('closeStarlightPopupBtn')
+		};
+		
+		// ============= 工具函数 =============
+		const Utils = {
+			// 显示提示消息
+			showTip(message, type = 'info') {
+				DOM.tipMessage.textContent = message;
+				DOM.tipMessage.className = 'tip-message';
+				
+				switch(type) {
+					case 'success':
+						DOM.tipMessage.classList.add('tip-success');
+						break;
+					case 'error':
+						DOM.tipMessage.classList.add('tip-error');
+						break;
+					case 'info':
+						DOM.tipMessage.classList.add('tip-info');
+						break;
+				}
+				
+				// 自动消失
+				if (type === 'error') {
+					setTimeout(() => {
+						if (DOM.tipMessage.textContent === message) {
+							DOM.tipMessage.textContent = '';
+							DOM.tipMessage.className = 'tip-message';
+						}
+					}, 3000);
+				}
+			},
+			
+			// 生成随机哈希值
+			hashString(str) {
+				let hash = 0;
+				for (let i = 0; i < str.length; i++) {
+					hash = str.charCodeAt(i) + ((hash << 5) - hash);
+				}
+				return Math.abs(hash);
+			},
+			
+			// 防抖函数
+			debounce(func, wait) {
+				let timeout;
+				return function executedFunction(...args) {
+					const later = () => {
+						clearTimeout(timeout);
+						func(...args);
+					};
+					clearTimeout(timeout);
+					timeout = setTimeout(later, wait);
+				};
+			},
+			
+			// 节流函数
+			throttle(func, limit) {
+				let inThrottle;
+				return function(...args) {
+					if (!inThrottle) {
+						func.apply(this, args);
+						inThrottle = true;
+						setTimeout(() => inThrottle = false, limit);
+					}
+				};
+			},
+			
+			// 生成随机整数
+			randomInt(min, max) {
+				return Math.floor(Math.random() * (max - min + 1)) + min;
+			},
+			
+			// 生成随机颜色
+			randomColor(type = 'primary') {
+				const colors = {
+					primary: ['#6366f1', '#818cf8', '#4f46e5', '#8b5cf6'],
+					accent: ['#ec4899', '#f472b6', '#db2777', '#f9a8d4'],
+					success: ['#10b981', '#34d399', '#059669', '#86efac'],
+					warning: ['#f59e0b', '#fbbf24', '#d97706', '#fde047']
+				};
+				
+				const colorSet = colors[type] || colors.primary;
+				return colorSet[Math.floor(Math.random() * colorSet.length)];
+			},
+			
+			// 检查是否为移动设备
+			isTouchDevice() {
+				return 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+			},
+			
+			// 添加触摸反馈
+			createTouchFeedback(x, y) {
+				const feedback = document.createElement('div');
+				feedback.style.cssText = `
+					position: fixed;
+					left: ${x}px;
+					top: ${y}px;
+					width: 1px;
+					height: 1px;
+					border-radius: 50%;
+					background: rgba(255, 255, 255, 0.5);
+					pointer-events: none;
+					z-index: 9999;
+					transform: translate(-50%, -50%);
+					animation: touchRipple 0.6s ease-out;
+				`;
+				
+				document.body.appendChild(feedback);
+				
+				setTimeout(() => {
+					feedback.remove();
+				}, 600);
+			}
+		};
+		
+		// ============= 星空背景系统 =============
+		class Starfield {
+			constructor(container) {
+				this.container = container;
+				this.stars = [];
+				this.init();
+			}
+			
+			init() {
+				this.createStars(150);
+				this.animate();
+			}
+			
+			createStars(count) {
+				for (let i = 0; i < count; i++) {
+					const star = document.createElement('div');
+					star.className = 'star';
+					
+					const size = Math.random() * 3 + 1;
+					const x = Math.random() * 100;
+					const y = Math.random() * 100;
+					const duration = Math.random() * 5 + 3;
+					const delay = Math.random() * 5;
+					
+					star.style.cssText = `
+						width: ${size}px;
+						height: ${size}px;
+						left: ${x}%;
+						top: ${y}%;
+						animation-duration: ${duration}s;
+						animation-delay: ${delay}s;
+					`;
+					
+					this.container.appendChild(star);
+					this.stars.push(star);
+				}
+			}
+			
+			animate() {
+				// 星星已经有CSS动画，这里可以添加额外的动态效果
+			}
+		}
+		
+		// ============= 粒子系统 =============
+		class ParticleSystem {
+			constructor(container) {
+				this.container = container;
+				this.particles = [];
+			}
+			
+			createParticles(x, y, count = 30, type = 'love') {
+				const colors = {
+					love: ['#ec4899', '#f472b6', '#fb7185', '#f9a8d4'],
+					star: ['#fde047', '#facc15', '#eab308', '#fef08a'],
+					leaf: ['#4ade80', '#22c55e', '#16a34a', '#86efac'],
+					primary: ['#6366f1', '#818cf8', '#8b5cf6', '#a78bfa']
+				};
+				
+				const colorSet = colors[type] || colors.love;
+				
+				for (let i = 0; i < count; i++) {
+					this.createParticle(x, y, colorSet, type);
+				}
+			}
+			
+			createParticle(x, y, colors, type) {
+				const particle = document.createElement('div');
+				particle.className = 'particle';
+				
+				const size = Math.random() * 10 + 5;
+				const color = colors[Math.floor(Math.random() * colors.length)];
+				const angle = Math.random() * Math.PI * 2;
+				const distance = Math.random() * 100 + 50;
+				const duration = Math.random() * 1.5 + 0.5;
+				
+				particle.style.cssText = `
+					width: ${size}px;
+					height: ${size}px;
+					background: ${color};
+					left: ${x}px;
+					top: ${y}px;
+					transform: translate(-50%, -50%);
+				`;
+				
+				if (type === 'star') {
+					particle.style.borderRadius = '0';
+					particle.style.clipPath = 'polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)';
+				} else if (type === 'leaf') {
+					particle.style.borderRadius = '50% 0';
+					particle.style.transform = 'translate(-50%, -50%) rotate(45deg)';
+				}
+				
+				this.container.appendChild(particle);
+				
+				// 动画
+				requestAnimationFrame(() => {
+					particle.style.transition = `all ${duration}s cubic-bezier(0.34, 1.56, 0.64, 1)`;
+					particle.style.opacity = '0.8';
+					particle.style.transform = `
+						translate(-50%, -50%)
+						translate(${Math.cos(angle) * distance}px, ${Math.sin(angle) * distance}px)
+						scale(0.2)
+						${type === 'leaf' ? 'rotate(405deg)' : ''}
+					`;
+					particle.style.opacity = '0';
+				});
+				
+				// 移除
+				setTimeout(() => {
+					if (particle.parentNode) {
+						particle.parentNode.removeChild(particle);
+					}
+				}, duration * 1000);
+				
+				this.particles.push(particle);
+			}
+			
+			clear() {
+				this.particles.forEach(particle => {
+					if (particle.parentNode) {
+						particle.parentNode.removeChild(particle);
+					}
+				});
+				this.particles = [];
+			}
+		}
+		
+		// ============= 信封系统 =============
+		class EnvelopeSystem {
+			constructor() {
+				this.wrapper = DOM.envelopeWrapper;
+				this.heart = DOM.heartSticker;
+				this.letter = this.wrapper.querySelector('.letter');
+				this.shell = this.wrapper.querySelector('.envelope-shell');
+				this.init();
+			}
+			
+			init() {
+				this.bindEvents();
+				this.setupInteractiveEffects();
+			}
+			
+			bindEvents() {
+				// 鼠标事件
+				this.wrapper.addEventListener('mousedown', this.handleMouseDown.bind(this));
+				document.addEventListener('mousemove', this.handleMouseMove.bind(this));
+				document.addEventListener('mouseup', this.handleMouseUp.bind(this));
+				
+				// 触摸事件
+				this.wrapper.addEventListener('touchstart', this.handleTouchStart.bind(this), { passive: true });
+				this.wrapper.addEventListener('touchmove', this.handleTouchMove.bind(this), { passive: true });
+				this.wrapper.addEventListener('touchend', this.handleTouchEnd.bind(this), { passive: true });
+				
+				// 点击事件
+				this.wrapper.addEventListener('click', this.handleClick.bind(this));
+				
+				// 爱心贴纸事件
+				this.bindHeartEvents();
+			}
+			
+			bindHeartEvents() {
+				// 双击爱心
+				this.heart.addEventListener('dblclick', (e) => {
+					e.stopPropagation();
+					this.triggerEgg('gamepartner');
+					particleSystem.createParticles(e.clientX, e.clientY, 40, 'love');
+				});
+				
+				// 长按爱心
+				this.heart.addEventListener('mousedown', (e) => {
+					STATE.longPressTimer = setTimeout(() => {
+						this.triggerEgg('koi');
+						particleSystem.createParticles(e.clientX, e.clientY, 50, 'star');
+					}, 1000);
+				});
+				
+				this.heart.addEventListener('mouseup', () => {
+					clearTimeout(STATE.longPressTimer);
+				});
+				
+				this.heart.addEventListener('mouseleave', () => {
+					clearTimeout(STATE.longPressTimer);
+				});
+				
+				// 触摸事件
+				this.heart.addEventListener('touchstart', (e) => {
+					STATE.longPressTimer = setTimeout(() => {
+						const touch = e.touches[0];
+						this.triggerEgg('koi');
+						particleSystem.createParticles(touch.clientX, touch.clientY, 50, 'star');
+					}, 1000);
+				}, { passive: true });
+				
+				this.heart.addEventListener('touchend', () => {
+					clearTimeout(STATE.longPressTimer);
+				});
+			}
+			
+			handleMouseDown(e) {
+				if (STATE.isEnvelopeOpen) return;
+				STATE.isDragging = true;
+				STATE.touchStartY = e.clientY;
+				this.wrapper.style.transition = 'none';
+			}
+			
+			handleMouseMove(e) {
+				if (!STATE.isDragging || STATE.isEnvelopeOpen) return;
+				
+				const diffY = STATE.touchStartY - e.clientY;
+				if (diffY < 0) return;
+				
+				const progress = Math.min(diffY / 100, 1);
+				this.updateEnvelopePosition(progress);
+			}
+			
+			handleMouseUp() {
+				if (!STATE.isDragging) return;
+				STATE.isDragging = false;
+				
+				const diffY = STATE.touchStartY - event.clientY;
+				this.finalizeEnvelopeMovement(diffY);
+			}
+			
+			handleTouchStart(e) {
+				if (STATE.isEnvelopeOpen) return;
+				STATE.isDragging = true;
+				STATE.touchStartY = e.touches[0].clientY;
+				this.wrapper.style.transition = 'none';
+			}
+			
+			handleTouchMove(e) {
+				if (!STATE.isDragging || STATE.isEnvelopeOpen) return;
+				
+				const diffY = STATE.touchStartY - e.touches[0].clientY;
+				if (diffY < 0) return;
+				
+				const progress = Math.min(diffY / 100, 1);
+				this.updateEnvelopePosition(progress);
+			}
+			
+			handleTouchEnd(e) {
+				if (!STATE.isDragging) return;
+				STATE.isDragging = false;
+				
+				const diffY = STATE.touchStartY - e.changedTouches[0].clientY;
+				this.finalizeEnvelopeMovement(diffY);
+			}
+			
+			handleClick(e) {
+				if (STATE.isDragging || STATE.isEnvelopeOpen) return;
+				if (e.target.closest('.heart-sticker')) return;
+				
+				STATE.envelopeClickCount++;
+				if (STATE.envelopeClickCount >= 5) {
+					STATE.envelopeClickCount = 0;
+					this.triggerEgg('wish');
+					particleSystem.createParticles(
+						window.innerWidth / 2,
+						window.innerHeight / 2,
+						60,
+						'star'
+					);
+				} else {
+					this.open();
+				}
+			}
+			
+			updateEnvelopePosition(progress) {
+				this.letter.style.transform = `translateY(calc(100% + 40px - ${progress * 150}px))`;
+				this.letter.style.opacity = progress;
+				this.shell.style.transform = `translateY(-${progress * 30}px) scale(${1 - progress * 0.05})`;
+				this.shell.style.opacity = 1 - progress * 0.6;
+			}
+			
+			finalizeEnvelopeMovement(diffY) {
+				this.wrapper.style.transition = '';
+				
+				if (diffY >= 30) {
+					this.open();
+				} else {
+					this.close();
+				}
+			}
+			
+			open() {
+				STATE.isEnvelopeOpen = true;
+				this.wrapper.classList.add('open');
+				this.letter.style.transform = 'translateY(0)';
+				this.letter.style.opacity = '1';
+				this.shell.style.transform = 'translateY(-40px) scale(0.92)';
+				this.shell.style.opacity = '0.3';
+				
+				DOM.closeEnvelopeBtn.style.display = 'flex';
+				
+				// 触发触摸反馈
+				if (Utils.isTouchDevice()) {
+					Utils.createTouchFeedback(window.innerWidth / 2, window.innerHeight / 2);
+				}
+			}
+			
+			close() {
+				STATE.isEnvelopeOpen = false;
+				this.wrapper.classList.remove('open');
+				this.letter.style.transform = 'translateY(calc(100% + 40px))';
+				this.letter.style.opacity = '0';
+				this.shell.style.transform = 'translateY(0) scale(1)';
+				this.shell.style.opacity = '1';
+				
+				DOM.closeEnvelopeBtn.style.display = 'none';
+			}
+			
+			setupInteractiveEffects() {
+				// 信封封面连续点击
+				const frontText = this.wrapper.querySelector('.envelope-front-text');
+				frontText.addEventListener('click', (e) => {
+					e.stopPropagation();
+					if (STATE.isEnvelopeOpen) return;
+					
+					STATE.envelopeClickCount++;
+					if (STATE.envelopeClickCount >= 5) {
+						STATE.envelopeClickCount = 0;
+						this.triggerEgg('wish');
+						particleSystem.createParticles(
+							e.clientX || e.touches[0].clientX,
+							e.clientY || e.touches[0].clientY,
+							60,
+							'star'
+						);
+					}
+				});
+			}
+			
+			triggerEgg(eggType) {
+				// 触发彩蛋逻辑
+				if (eggHandlers[eggType]) {
+					eggHandlers[eggType]();
+				}
+			}
+			
+			updateRecipient(name) {
+				DOM.displayName.textContent = name;
+				
+				// 更新信件内容
+				this.updateLetterContent(name);
+			}
+			
+			updateLetterContent(name) {
+				const isTarget = name.toLowerCase() === CONFIG.TARGET_NAME.toLowerCase();
+				
+				if (isTarget) {
+					DOM.letterGreeting.textContent = "天娇，我的前桌小伙伴：";
+					DOM.signatureName.textContent = "吴俊豪";
+					
+					DOM.letterContent.innerHTML = `
+						<p class="letter-paragraph">新的一年来啦，祝你元旦快乐，天天开心呀！</p>
+						<p class="letter-paragraph">还记得11月21号换座位之前，你坐在我前面的日子真的特别好。你性格超级好，又体贴又靠谱，总主动跟我分享我喜欢的人的信息，那些小帮助真的帮了我好大忙，我一直记在心里，真的特别感谢你！</p>
+						<p class="letter-paragraph">我们之前一起玩<span class="letter-highlight">暗区突围</span>的样子我还记着呢，你第一把被打死、第二把又被淘汰，却一点都不生气，还笑着说"再来一次"，现在想起来还挺有意思的。</p>
+						<p class="letter-paragraph">平时你学习也特别认真，做题的时候专注劲儿特别让人佩服，就算遇到难一点的题，也会慢慢琢磨不放弃，这种坚持的样子真的很棒。新的一年，希望你学业能更上一层楼，遇到的难题都能顺利解决，考试都能考出自己满意的成绩！</p>
+						<p class="letter-paragraph">生活里也希望你一直开开心心的，和好朋友们相处得越来越好，跟家人也能一直和睦幸福，每天都有好心情，笑容永远灿烂，不管做什么都顺顺利利的！</p>
+						<p class="letter-paragraph">愿我们的友谊像冬日的暖阳，温暖彼此；像暗区的默契队友，互相扶持。新的一年，不管是学习还是生活，都愿你事事顺心，惊喜不断！</p>
+					`;
+					
+					DOM.letterClosing.textContent = "再次祝你元旦快乐，新的一年一切都好呀！";
+				} else {
+					DOM.letterGreeting.textContent = `亲爱的${name}：`;
+					DOM.signatureName.textContent = "你的朋友";
+					
+					// 随机选择通用祝福
+					const hash = Utils.hashString(name);
+					const blessingIndex = hash % CONFIG.BLESSINGS.length;
+					const blessing = CONFIG.BLESSINGS[blessingIndex];
+					
+					DOM.letterContent.innerHTML = `
+						<p class="letter-paragraph">新年好！在这辞旧迎新的时刻，我想把最真挚的祝福送给你。</p>
+						<p class="letter-paragraph">过去的一年里，感谢有你的陪伴和支持。我们一起度过了许多难忘的时光，这些记忆我会好好珍藏。</p>
+						<p class="letter-paragraph">${blessing}</p>
+						<p class="letter-paragraph">新的一年，愿你继续保持对生活的热爱，对梦想的追求。无论遇到什么挑战，都请相信自己的能力，你一定可以克服一切困难！</p>
+						<p class="letter-paragraph">愿你的2026年充满阳光和欢笑，每一个日子都值得被铭记，每一份努力都能收获回报。</p>
+					`;
+					
+					DOM.letterClosing.textContent = "祝你元旦快乐，新年一切顺利！";
+				}
+			}
+		}
+		
+		// ============= 彩蛋系统 =============
+		const eggHandlers = {
+			// 表白信彩蛋
+			confession: () => {
+				STATE.discoveredEggs.add('confession');
+				updateEggCount();
+				DOM.confessionPopup.classList.add('active');
+				STATE.activePopup = 'confession';
+				particleSystem.createParticles(
+					window.innerWidth / 2,
+					window.innerHeight / 2,
+					80,
+					'love'
+				);
+			},
+			
+			// 蔡好晴彩蛋
+			cai: () => {
+				STATE.discoveredEggs.add('cai');
+				updateEggCount();
+				DOM.caiPopup.classList.add('active');
+				STATE.activePopup = 'cai';
+				particleSystem.createParticles(
+					window.innerWidth / 2,
+					window.innerHeight / 2,
+					60,
+					'leaf'
+				);
+			},
+			
+			// 暗区突围彩蛋
+			darkzone: () => {
+				STATE.discoveredEggs.add('darkzone');
+				updateEggCount();
+				DOM.darkzonePopup.classList.add('active');
+				STATE.activePopup = 'darkzone';
+				particleSystem.createParticles(
+					window.innerWidth / 2,
+					window.innerHeight / 2,
+					70,
+					'primary'
+				);
+			},
+			
+			// 回忆彩蛋
+			memory: () => {
+				STATE.discoveredEggs.add('memory');
+				updateEggCount();
+				showCustomPopup(
+					'专属回忆彩蛋',
+					'fa-clock-o',
+					'还记得11月21号换座位的那天吗？<br>虽然不能再做前后桌，但那些一起讨论题目、分享小秘密、开黑打游戏的时光，都会成为最珍贵的回忆～<br><br>新的一年，愿我们的友谊像暗区的装备一样，越攒越富有！',
+					'primary'
+				);
+			},
+			
+			// 元旦祝福彩蛋
+			newyear: () => {
+				STATE.discoveredEggs.add('newyear');
+				updateEggCount();
+				showCustomPopup(
+					'双倍幸运祝福',
+					'fa-gift',
+					'恭喜触发双倍祝福彩蛋！<br><br>第一份：学业猛进，科科满分！<br>第二份：快乐加倍，好运连连！<br><br>愿你新的一年，好事成双，福气满满！',
+					'success'
+				);
+			},
+			
+			// 游戏搭档彩蛋
+			gamepartner: () => {
+				STATE.discoveredEggs.add('gamepartner');
+				updateEggCount();
+				showCustomPopup(
+					'最佳游戏搭档祝福',
+					'fa-users',
+					'恭喜解锁「最佳游戏搭档」彩蛋！<br><br>祝天娇和俊豪：<br>暗区开黑永远默契满分，<br>战术配合无懈可击，<br>每次撤离都满载而归，<br>游戏之外也能一直做最好的朋友！',
+					'primary'
+				);
+			},
+			
+			// 学霸彩蛋
+			study: () => {
+				STATE.discoveredEggs.add('study');
+				updateEggCount();
+				showCustomPopup(
+					'学业逆袭彩蛋',
+					'fa-graduation-cap',
+					'触发「学霸模式」彩蛋！<br><br>祝天娇新的一年：<br>难题秒解，知识点过目不忘，<br>考试超常发挥，排名一路飙升，<br>劳逸结合，学习娱乐两不耽误，<br>成为全班同学都羡慕的学霸！',
+					'success'
+				);
+			},
+			
+			// 友谊彩蛋
+			friendship: () => {
+				STATE.discoveredEggs.add('friendship');
+				updateEggCount();
+				showCustomPopup(
+					'友谊长存彩蛋',
+					'fa-handshake-o',
+					'恭喜触发「友谊长存」彩蛋！<br><br>愿天娇和俊豪的友谊：<br>像暗区的安全箱一样坚固，<br>像满改装备一样闪耀，<br>无论时光如何变化，<br>永远是彼此最靠谱的伙伴！',
+					'primary'
+				);
+			},
+			
+			// 星光彩蛋
+			starlight: () => {
+				STATE.discoveredEggs.add('starlight');
+				updateEggCount();
+				DOM.starlightPopup.classList.add('active');
+				STATE.activePopup = 'starlight';
+				particleSystem.createParticles(
+					window.innerWidth / 2,
+					window.innerHeight / 2,
+					100,
+					'star'
+				);
+			},
+			
+			// 锦鲤彩蛋
+			koi: () => {
+				STATE.discoveredEggs.add('koi');
+				updateEggCount();
+				showCustomPopup(
+					'锦鲤好运彩蛋',
+					'fa-tint',
+					'恭喜触发「锦鲤附体」彩蛋！<br><br>天娇专属好运buff已激活：<br>考试必过，抽奖必中，<br>暗区必出金，生活必顺心，<br>新的一年，好运连连，锦鲤附体！',
+					'warning'
+				);
+			},
+			
+			// 老六彩蛋
+			sixer: () => {
+				STATE.discoveredEggs.add('sixer');
+				updateEggCount();
+				showCustomPopup(
+					'老六专属祝福',
+					'fa-user-secret',
+					'祝天娇元旦老六附体！<br><br>暗区里：蹲人百发百中，<br>反蹲老六从不失手，<br>背包永远不缺物资，<br>成为暗区最让人敬畏的「隐形战神」！',
+					'darkzone'
+				);
+			},
+			
+			// 愿望彩蛋
+			wish: () => {
+				STATE.discoveredEggs.add('wish');
+				updateEggCount();
+				showCustomPopup(
+					'新年愿望彩蛋',
+					'fa-birthday-cake',
+					'触发「愿望成真」彩蛋！<br><br>请天娇许下一个新年愿望吧～<br>愿你的愿望：<br>在新的一年里全部实现，<br>所有美好都如期而至，<br>所有梦想都开花结果！',
+					'accent'
+				);
+			},
+			
+			// 反向祝福彩蛋
+			reverse: () => {
+				STATE.discoveredEggs.add('reverse');
+				updateEggCount();
+				
+				const name = DOM.recipientInput.value.trim();
+				const blessing = `谢谢你，${name}！<br><br>也祝你新的一年：<br>万事顺意，心想事成，<br>每天都开开心心，<br>所有的努力都有回报！<br><br>愿我们的友谊长存，一起迎接更美好的2026年！`;
+				
+				showGeneralPopup(blessing, '收到你的祝福啦！');
+			},
+			
+			// 开发者彩蛋
+			developer: () => {
+				STATE.discoveredEggs.add('developer');
+				updateEggCount();
+				
+				showCustomPopup(
+					'开发者彩蛋',
+					'fa-code',
+					'你发现了隐藏的开发者彩蛋！<br><br>这个元旦祝福系统由吴俊豪精心制作，<br>使用了超过4000行代码，<br>包含了15+个隐藏彩蛋，<br>希望能给你带来惊喜和快乐！<br><br>祝你元旦快乐，新年快乐！',
+					'primary'
+				);
+			},
+			
+			// 彩蛋库
+			eggs: () => {
+				showEasterEggsSection();
+			}
+		};
+		
+		// ============= 弹窗系统 =============
+		function showGeneralPopup(message, title = '元旦快乐！') {
+			DOM.generalPopupMessage.innerHTML = message;
+			
+			const popupTitle = DOM.generalPopup.querySelector('.popup-title');
+			popupTitle.innerHTML = `<i class="fa fa-heart"></i> ${title}`;
+			
+			DOM.generalPopup.classList.add('active');
+			STATE.activePopup = 'general';
+		}
+		
+		function showCustomPopup(title, icon, message, color = 'primary') {
+			// 创建弹窗
+			const popupId = 'custom-popup-' + Date.now();
+			const popupHTML = `
+				<div class="popup-overlay ${color}-popup" id="${popupId}">
+					<div class="popup-container">
+						<div class="popup-header">
+							<h2 class="popup-title">
+								<i class="fa ${icon}"></i> ${title}
+							</h2>
+						</div>
+						<div class="popup-content">
+							<div class="popup-message">${message}</div>
+						</div>
+						<div class="popup-footer">
+							<button class="popup-btn popup-btn-primary close-custom-popup">
+								收下祝福
+							</button>
+						</div>
+					</div>
+				</div>
+			`;
+			
+			document.body.insertAdjacentHTML('beforeend', popupHTML);
+			
+			const popup = document.getElementById(popupId);
+			popup.classList.add('active');
+			STATE.activePopup = popupId;
+			
+			// 绑定关闭事件
+			const closeBtn = popup.querySelector('.close-custom-popup');
+			closeBtn.addEventListener('click', () => {
+				closePopup(popupId);
+			});
+			
+			// 点击背景关闭
+			popup.addEventListener('click', (e) => {
+				if (e.target === popup) {
+					closePopup(popupId);
+				}
+			});
+		}
+		
+		function closePopup(popupId = null) {
+			const targetPopup = popupId ? document.getElementById(popupId) : DOM[STATE.activePopup + 'Popup'];
+			
+			if (targetPopup) {
+				targetPopup.classList.remove('active');
+				
+				setTimeout(() => {
+					if (popupId && targetPopup.parentNode) {
+						targetPopup.parentNode.removeChild(targetPopup);
+					}
+				}, 300);
+			}
+			
+			STATE.activePopup = null;
+		}
+		
+		// ============= 彩蛋展示区 =============
+		function showEasterEggsSection() {
+			DOM.envelopeSection.style.display = 'none';
+			DOM.easterEggsSection.style.display = 'block';
+			DOM.inputSection.style.display = 'none';
+			
+			updateEggsGrid();
+		}
+		
+		function updateEggsGrid() {
+			DOM.eggsGrid.innerHTML = '';
+			
+			Object.entries(CONFIG.EGG_DETAILS).forEach(([key, egg]) => {
+				const discovered = STATE.discoveredEggs.has(key);
+				
+				const eggCard = document.createElement('div');
+				eggCard.className = 'egg-card';
+				eggCard.style.opacity = discovered ? '1' : '0.6';
+				eggCard.style.filter = discovered ? 'none' : 'grayscale(0.5)';
+				
+				const colorClass = `theme-${egg.color}`;
+				const bgGradient = `bg-gradient-${egg.color}`;
+				
+				eggCard.innerHTML = `
+					<div class="egg-icon ${bgGradient}">
+						<i class="fa ${egg.icon}"></i>
+					</div>
+					<h3 class="egg-title ${colorClass}">${egg.title}</h3>
+					<p class="egg-desc">${egg.description}</p>
+					<div class="mt-20" style="font-size: 0.9rem; color: ${discovered ? 'var(--success)' : 'var(--text-tertiary)'}">
+						<i class="fa ${discovered ? 'fa-check-circle' : 'fa-lock'}"></i>
+						${discovered ? '已发现' : '待发现'}
+					</div>
+				`;
+				
+				if (discovered) {
+					eggCard.addEventListener('click', () => {
+						if (eggHandlers[key]) {
+							eggHandlers[key]();
+						}
+					});
+				} else {
+					eggCard.addEventListener('click', () => {
+						Utils.showTip('这个彩蛋还未被发现，继续探索吧！', 'info');
+					});
+				}
+				
+				DOM.eggsGrid.appendChild(eggCard);
+			});
+		}
+		
+		function updateEggCount() {
+			DOM.eggCount.textContent = STATE.discoveredEggs.size;
+		}
+		
+		// ============= 输入处理系统 =============
+		function handleInputSubmit() {
+			const name = DOM.recipientInput.value.trim();
+			
+			if (!name) {
+				Utils.showTip('请输入收件人姓名~', 'error');
+				return;
+			}
+			
+			// 检查是否为蔡好晴
+			if (name === CONFIG.CAI_NAME) {
+				eggHandlers.cai();
+				DOM.recipientInput.value = '';
+				return;
+			}
+			
+			// 检查是否为吴天娇
+			if (name.toLowerCase() === CONFIG.TARGET_NAME.toLowerCase()) {
+				showEnvelopeForUser(name);
+				return;
+			}
+			
+			// 检查彩蛋关键词
+			const lowerName = name.toLowerCase();
+			if (CONFIG.EASTER_EGGS[lowerName]) {
+				const eggType = CONFIG.EASTER_EGGS[lowerName];
+				if (eggHandlers[eggType]) {
+					eggHandlers[eggType]();
+					DOM.recipientInput.value = '';
+					return;
+				}
+			}
+			
+			// 默认显示通用祝福
+			showGeneralBlessing(name);
+		}
+		
+		function showEnvelopeForUser(name) {
+			STATE.currentUser = name;
+			
+			DOM.inputSection.style.display = 'none';
+			DOM.envelopeSection.style.display = 'block';
+			DOM.easterEggsSection.style.display = 'none';
+			DOM.resetBtn.style.display = 'flex';
+			
+			// 更新信封显示
+			envelopeSystem.updateRecipient(name);
+			
+			// 滚动到信封区域
+			setTimeout(() => {
+				DOM.envelopeSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+			}, 100);
+			
+			// 触发粒子效果
+			particleSystem.createParticles(
+				window.innerWidth / 2,
+				window.innerHeight / 3,
+				50,
+				'primary'
+			);
+			
+			Utils.showTip('专属信封已解锁！点击或拖拽开启', 'success');
+		}
+		
+		function showGeneralBlessing(name) {
+			const hash = Utils.hashString(name);
+			const blessingIndex = hash % CONFIG.BLESSINGS.length;
+			const blessing = `${name}，${CONFIG.BLESSINGS[blessingIndex]}`;
+			
+			showGeneralPopup(blessing);
+			DOM.recipientInput.value = '';
+		}
+		
+		function handleReset() {
+			DOM.recipientInput.value = '';
+			DOM.envelopeSection.style.display = 'none';
+			DOM.easterEggsSection.style.display = 'none';
+			DOM.inputSection.style.display = 'block';
+			DOM.resetBtn.style.display = 'none';
+			
+			envelopeSystem.close();
+			STATE.currentUser = null;
+			
+			// 滚动到输入区域
+			setTimeout(() => {
+				DOM.inputSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+			}, 100);
+			
+			Utils.showTip('可以重新输入姓名了', 'info');
+		}
+		
+		// ============= 音乐系统 =============
+		function toggleMusic() {
+			if (STATE.musicPlaying) {
+				DOM.bgMusic.pause();
+				DOM.musicPlayer.classList.remove('playing');
+			} else {
+				DOM.bgMusic.play().catch(e => {
+					console.log('音乐播放失败:', e);
+					Utils.showTip('音乐播放失败，请检查浏览器设置', 'error');
+				});
+				DOM.musicPlayer.classList.add('playing');
+			}
+			
+			STATE.musicPlaying = !STATE.musicPlaying;
+		}
+		
+		// ============= 滚动处理 =============
+		function handleScroll() {
+			// 显示/隐藏返回顶部按钮
+			if (window.scrollY > 300) {
+				DOM.backToTop.classList.add('visible');
+			} else {
+				DOM.backToTop.classList.remove('visible');
+			}
+		}
+		
+		// ============= 初始化函数 =============
+		function init() {
+			// 初始化星空背景
+			const starfield = new Starfield(DOM.starsContainer);
+			
+			// 初始化粒子系统
+			window.particleSystem = new ParticleSystem(DOM.particlesContainer);
+			
+			// 初始化信封系统
+			window.envelopeSystem = new EnvelopeSystem();
+			
+			// 绑定事件
+			bindEvents();
+			
+			// 初始动画
+			startInitialAnimations();
+		}
+		
+		function bindEvents() {
+			// 输入提交
+			DOM.submitBtn.addEventListener('click', handleInputSubmit);
+			DOM.recipientInput.addEventListener('keypress', (e) => {
+				if (e.key === 'Enter') {
+					handleInputSubmit();
+				}
+			});
+			
+			// 输入实时检查
+			DOM.recipientInput.addEventListener('input', Utils.debounce((e) => {
+				const value = e.target.value.trim().toLowerCase();
+				
+				// 清空提示
+				if (!value) {
+					DOM.tipMessage.textContent = '';
+					DOM.tipMessage.className = 'tip-message';
+				}
+				
+				// 检查彩蛋关键词
+				if (CONFIG.EASTER_EGGS[value]) {
+					Utils.showTip(`发现彩蛋关键词：${value}`, 'info');
+				}
+			}, 300));
+			
+			// 重置按钮
+			DOM.resetBtn.addEventListener('click', handleReset);
+			
+			// 关闭信封按钮
+			DOM.closeEnvelopeBtn.addEventListener('click', () => {
+				envelopeSystem.close();
+			});
+			
+			// 彩蛋展示按钮
+			DOM.showEasterEggsBtn.addEventListener('click', showEasterEggsSection);
+			
+			// 返回信封按钮
+			DOM.backToEnvelopeBtn.addEventListener('click', () => {
+				DOM.easterEggsSection.style.display = 'none';
+				DOM.envelopeSection.style.display = 'block';
+			});
+			
+			// 音乐控制
+			DOM.musicPlayer.addEventListener('click', toggleMusic);
+			
+			// 返回顶部
+			DOM.backToTop.addEventListener('click', () => {
+				window.scrollTo({ top: 0, behavior: 'smooth' });
+			});
+			
+			// 滚动事件
+			window.addEventListener('scroll', Utils.throttle(handleScroll, 100));
+			
+			// 弹窗关闭按钮
+			DOM.closeGeneralPopupBtn.addEventListener('click', () => closePopup('general'));
+			DOM.closeConfessionPopupBtn.addEventListener('click', () => closePopup('confession'));
+			DOM.closeCaiPopupBtn.addEventListener('click', () => closePopup('cai'));
+			DOM.closeDarkzonePopupBtn.addEventListener('click', () => closePopup('darkzone'));
+			DOM.closeStarlightPopupBtn.addEventListener('click', () => closePopup('starlight'));
+			
+			// 弹窗背景点击关闭
+			document.querySelectorAll('.popup-overlay').forEach(popup => {
+				popup.addEventListener('click', (e) => {
+					if (e.target === popup) {
+						closePopup(popup.id);
+					}
+				});
+			});
+			
+			// 分享按钮
+			DOM.shareGeneralPopupBtn.addEventListener('click', () => {
+				if (navigator.share) {
+					navigator.share({
+						title: '元旦祝福',
+						text: '送你一份特别的元旦祝福！',
+						url: window.location.href
+					});
+				} else {
+					// 复制到剪贴板
+					const message = DOM.generalPopupMessage.textContent;
+					navigator.clipboard.writeText(message).then(() => {
+						Utils.showTip('祝福已复制到剪贴板！', 'success');
+					});
+				}
+			});
+			
+			// 阻止滚动穿透
+			document.addEventListener('touchmove', (e) => {
+				if (STATE.activePopup) {
+					e.preventDefault();
+				}
+			}, { passive: false });
+			
+			// 阻止右键菜单
+			document.addEventListener('contextmenu', (e) => {
+				if (e.target.closest('.envelope-wrapper') || e.target.closest('.heart-sticker')) {
+					e.preventDefault();
+				}
+			});
+		}
+		
+		function startInitialAnimations() {
+			// 隐藏加载界面
+			setTimeout(() => {
+				DOM.loaderContainer.classList.add('fade-out');
+				
+				setTimeout(() => {
+					DOM.loaderContainer.style.display = 'none';
+					
+					// 初始粒子效果
+					particleSystem.createParticles(
+						window.innerWidth / 2,
+						window.innerHeight / 2,
+						100,
+						'star'
+					);
+					
+					// 初始提示
+					setTimeout(() => {
+						Utils.showTip('请输入收件人姓名开始探索', 'info');
+					}, 500);
+					
+				}, 800);
+			}, 1500);
+			
+			// 爱心贴纸动画
+			setInterval(() => {
+				DOM.heartSticker.style.animation = 'none';
+				setTimeout(() => {
+					DOM.heartSticker.style.animation = 'heartFloat 4s infinite ease-in-out';
+				}, 10);
+			}, 12000);
+		}
+		
+		// ============= 页面加载完成 =============
+		document.addEventListener('DOMContentLoaded', init);
+		
+		// 窗口大小变化时重新计算
+		window.addEventListener('resize', Utils.debounce(() => {
+			if (STATE.currentUser && DOM.envelopeSection.style.display === 'block') {
+				DOM.envelopeSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+			}
+		}, 300));
+		
+		// 添加触摸反馈
+		document.addEventListener('touchstart', (e) => {
+			if (Utils.isTouchDevice()) {
+				Utils.createTouchFeedback(e.touches[0].clientX, e.touches[0].clientY);
+			}
+		}, { passive: true });
+		
+	</script>
+</body>
+</html>
